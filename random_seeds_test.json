@@ -1,0 +1,333 @@
+{
+  "mode": "fast",
+  "seeds": [
+    999,
+    777,
+    555
+  ],
+  "per_seed": [
+    {
+      "seed": 999,
+      "config": {
+        "seed": 999,
+        "n_services": 12,
+        "days": 7,
+        "deploys": 30,
+        "topology_mutations": 8,
+        "incidents_train": 24,
+        "incidents_eval": 10,
+        "incident_families": 5,
+        "background_density": 200,
+        "start_ts": "2026-05-01T00:00:00Z"
+      },
+      "ingest_ms": 563.57,
+      "n_train": 11982,
+      "n_eval": 5016,
+      "n_signals": 10,
+      "mode": "fast",
+      "per_incident": [
+        {
+          "incident_id": "INC-28615-3",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.6,
+          "remediation_matches": true,
+          "latency_ms": 0.012399978004395962
+        },
+        {
+          "incident_id": "INC-46868-0",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.01309998333454132
+        },
+        {
+          "incident_id": "INC-53876-2",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.4,
+          "remediation_matches": true,
+          "latency_ms": 0.3268000145908445
+        },
+        {
+          "incident_id": "INC-72985-4",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.3406000032555312
+        },
+        {
+          "incident_id": "INC-90508-4",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.31540001509711146
+        },
+        {
+          "incident_id": "INC-10493-1",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.4,
+          "remediation_matches": true,
+          "latency_ms": 0.3129999968223274
+        },
+        {
+          "incident_id": "INC-15276-0",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.6,
+          "remediation_matches": true,
+          "latency_ms": 0.3080999886151403
+        },
+        {
+          "incident_id": "INC-30745-0",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.6,
+          "remediation_matches": true,
+          "latency_ms": 0.3108999808318913
+        },
+        {
+          "incident_id": "INC-57854-0",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.42130000656470656
+        },
+        {
+          "incident_id": "INC-95666-2",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.6,
+          "remediation_matches": true,
+          "latency_ms": 0.37140000495128334
+        }
+      ],
+      "summary": {
+        "recall@5": 0.6,
+        "precision@5_mean": 0.32,
+        "remediation_acc": 1.0,
+        "latency_p95_ms": 0.37,
+        "latency_mean_ms": 0.27,
+        "n": 10
+      }
+    },
+    {
+      "seed": 777,
+      "config": {
+        "seed": 777,
+        "n_services": 12,
+        "days": 7,
+        "deploys": 30,
+        "topology_mutations": 8,
+        "incidents_train": 24,
+        "incidents_eval": 10,
+        "incident_families": 5,
+        "background_density": 200,
+        "start_ts": "2026-05-01T00:00:00Z"
+      },
+      "ingest_ms": 547.04,
+      "n_train": 11968,
+      "n_eval": 5030,
+      "n_signals": 10,
+      "mode": "fast",
+      "per_incident": [
+        {
+          "incident_id": "INC-22155-4",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.009700015652924776
+        },
+        {
+          "incident_id": "INC-32189-3",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.010399991879239678
+        },
+        {
+          "incident_id": "INC-33976-1",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.315699988277629
+        },
+        {
+          "incident_id": "INC-62166-2",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.4,
+          "remediation_matches": true,
+          "latency_ms": 0.30270000570453703
+        },
+        {
+          "incident_id": "INC-87472-4",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.3245999978389591
+        },
+        {
+          "incident_id": "INC-29416-0",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.225499999942258
+        },
+        {
+          "incident_id": "INC-35610-4",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.31040000612847507
+        },
+        {
+          "incident_id": "INC-50967-1",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.2872000040952116
+        },
+        {
+          "incident_id": "INC-62473-4",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.4,
+          "remediation_matches": true,
+          "latency_ms": 0.28569999267347157
+        },
+        {
+          "incident_id": "INC-69819-0",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.27589997625909746
+        }
+      ],
+      "summary": {
+        "recall@5": 0.5,
+        "precision@5_mean": 0.14,
+        "remediation_acc": 1.0,
+        "latency_p95_ms": 0.32,
+        "latency_mean_ms": 0.23,
+        "n": 10
+      }
+    },
+    {
+      "seed": 555,
+      "config": {
+        "seed": 555,
+        "n_services": 12,
+        "days": 7,
+        "deploys": 30,
+        "topology_mutations": 8,
+        "incidents_train": 24,
+        "incidents_eval": 10,
+        "incident_families": 5,
+        "background_density": 200,
+        "start_ts": "2026-05-01T00:00:00Z"
+      },
+      "ingest_ms": 535.9,
+      "n_train": 11923,
+      "n_eval": 5075,
+      "n_signals": 10,
+      "mode": "fast",
+      "per_incident": [
+        {
+          "incident_id": "INC-17601-3",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.0109999964479357
+        },
+        {
+          "incident_id": "INC-28178-2",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.011500000255182385
+        },
+        {
+          "incident_id": "INC-38095-3",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.22429999080486596
+        },
+        {
+          "incident_id": "INC-40007-1",
+          "correct_family_in_top_k": false,
+          "precision_at_k": 0.0,
+          "remediation_matches": true,
+          "latency_ms": 0.2443999983370304
+        },
+        {
+          "incident_id": "INC-41991-0",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.3349999897181988
+        },
+        {
+          "incident_id": "INC-57275-3",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.31800000579096377
+        },
+        {
+          "incident_id": "INC-78883-2",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.30259997583925724
+        },
+        {
+          "incident_id": "INC-25952-4",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.3040999872609973
+        },
+        {
+          "incident_id": "INC-68514-4",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.2,
+          "remediation_matches": true,
+          "latency_ms": 0.31519998447038233
+        },
+        {
+          "incident_id": "INC-92728-2",
+          "correct_family_in_top_k": true,
+          "precision_at_k": 0.6,
+          "remediation_matches": true,
+          "latency_ms": 0.3449000068940222
+        }
+      ],
+      "summary": {
+        "recall@5": 0.7,
+        "precision@5_mean": 0.18,
+        "remediation_acc": 1.0,
+        "latency_p95_ms": 0.33,
+        "latency_mean_ms": 0.24,
+        "n": 10
+      }
+    }
+  ],
+  "aggregated": {
+    "recall@5": 0.6,
+    "precision@5_mean": 0.2133,
+    "remediation_acc": 1.0,
+    "latency_p95_ms": 0.37,
+    "latency_mean_ms": 0.2467,
+    "n_seeds": 3,
+    "n_signals_total": 30,
+    "n": 30
+  },
+  "score": {
+    "axes": {
+      "recall@5": 0.6,
+      "precision@5_mean": 0.2133,
+      "remediation_acc": 1.0,
+      "latency_p95_ms": 1.0,
+      "manual_context": null,
+      "manual_explain": null
+    },
+    "weighted_score": 0.562,
+    "max_automated": 0.8,
+    "note": "manual_* axes are panel-graded and excluded from the automated score"
+  }
+}
